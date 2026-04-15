@@ -14,3 +14,7 @@ The analysis of 10 data analyst job postings in Germany reveals several importan
 - **Cloud technologies (7/91)** such as AWS, Azure, and Snowflake are present but not dominant.
 - **Business and process-related skills (7/91)** are also expected, showing that analysts need to understand business contexts.
 - **Domain-specific skills (2/91)**, such as HR or marketing analytics, play only a minor role in general job requirements.
+
+## 📈 Skill Distribution
+
+![Skill Distribution](visuals/category_distribution.png)
